@@ -1,0 +1,10 @@
+{
+  "Name": "Roblox Inspector MCP Plugin",
+  "Description": "Read-only MCP plugin for inspecting Roblox Studio properties and objects",
+  "Author": "MCP Integration",
+  "Version": "1.0.0",
+  "Id": "roblox-inspector-mcp-plugin",
+  "Permissions": [
+    "HTTP"
+  ]
+}
